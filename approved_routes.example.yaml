@@ -1,0 +1,9 @@
+# Workflow fingerprint (from `report`) -> cheaper model.
+# Used only when a request sends the header `x-rescue-mode: canary`.
+# The target must be served by the same upstream and API key as the original model.
+#
+# routes:
+#   "0123456789abcdef":
+#     target_model: gpt-6-luna
+#     canary_pct: 0.05
+routes: {}

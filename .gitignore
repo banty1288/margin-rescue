@@ -1,0 +1,8 @@
+.venv/
+*.db
+*.jsonl
+!examples/sample.jsonl
+audit_report.*
+.env
+__pycache__/
+.pytest_cache/

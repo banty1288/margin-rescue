@@ -1,0 +1,12 @@
+services:
+  proxy:
+    build: .
+    environment:
+      UPSTREAM_BASE: ${UPSTREAM_BASE:-https://api.openai.com/v1}
+      UPSTREAM_TIMEOUT_S: ${UPSTREAM_TIMEOUT_S:-600}
+      LOOP_IDENTICAL_THRESHOLD: ${LOOP_IDENTICAL_THRESHOLD:-4}
+      APPROVED_ROUTES_FILE: /app/approved_routes.example.yaml
+    volumes:
+      - ./approved_routes.example.yaml:/app/approved_routes.example.yaml:ro
+    # Local machine only. The proxy has no authentication of its own.
+    ports: ["127.0.0.1:8080:8080"]

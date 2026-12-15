@@ -1,0 +1,6 @@
+# Comparison is strict by default. Loosen it only for fields where a difference is harmless.
+# Paths: "field.child" for JSON output, "*" for list items, "tool_name.argument" for tool calls.
+ignore:
+  - explanation
+  - items.*.note
+numeric_tolerance: 0.0

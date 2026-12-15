@@ -1,0 +1,54 @@
+{
+  "currency": "USD",
+  "global_enterprise_discount_pct": 0.0,
+  "models": {
+    "gpt-6.3-astra": {
+      "provider": "openai", "input_per_1m": 8.00, "cached_input_per_1m": 0.40, "output_per_1m": 40.00,
+      "long_context": {"above_input_tokens": 272000, "input_per_1m": 16.00, "cached_input_per_1m": 0.80, "output_per_1m": 60.00},
+      "checked_on": "2026-12-14", "source_url": "https://developers.openai.com/api/docs/pricing"
+    },
+    "gpt-6.2-astra": {
+      "provider": "openai", "input_per_1m": 8.00, "cached_input_per_1m": 0.40, "output_per_1m": 40.00,
+      "long_context": {"above_input_tokens": 272000, "input_per_1m": 16.00, "cached_input_per_1m": 0.80, "output_per_1m": 60.00},
+      "checked_on": "2026-12-14", "source_url": "https://developers.openai.com/api/docs/pricing"
+    },
+    "gpt-6.2-sol": {
+      "provider": "openai", "input_per_1m": 2.00, "cached_input_per_1m": 0.10, "output_per_1m": 10.00,
+      "long_context": {"above_input_tokens": 272000, "input_per_1m": 4.00, "cached_input_per_1m": 0.20, "output_per_1m": 15.00},
+      "checked_on": "2026-12-14", "source_url": "https://developers.openai.com/api/docs/pricing"
+    },
+    "gpt-6-luna": {
+      "provider": "openai", "input_per_1m": 0.10, "cached_input_per_1m": 0.01, "output_per_1m": 0.50,
+      "long_context": {"above_input_tokens": 272000, "input_per_1m": 0.20, "cached_input_per_1m": 0.02, "output_per_1m": 0.75},
+      "checked_on": "2026-12-14", "source_url": "https://developers.openai.com/api/docs/pricing"
+    },
+    "claude-opus-5-5": {
+      "provider": "anthropic", "input_per_1m": 4.00, "cached_input_per_1m": 0.20, "output_per_1m": 20.00,
+      "checked_on": "2026-12-14", "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    "claude-sonnet-5-5": {
+      "provider": "anthropic", "input_per_1m": 2.00, "cached_input_per_1m": 0.10, "output_per_1m": 10.00,
+      "checked_on": "2026-12-14", "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    "claude-haiku-5-5": {
+      "provider": "anthropic", "input_per_1m": 0.10, "cached_input_per_1m": 0.01, "output_per_1m": 0.50,
+      "long_context": {"above_input_tokens": 100000, "input_per_1m": 0.50, "cached_input_per_1m": 0.05, "output_per_1m": 2.50},
+      "checked_on": "2026-12-14", "source_url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    "gemini-3.8-flash": {
+      "provider": "google", "input_per_1m": 0.75, "cached_input_per_1m": 0.075, "output_per_1m": 3.75,
+      "valid_until": "2026-12-31", "checked_on": "2026-12-14",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "note": "Published rate doubles on 2027-01-01; refresh this entry after 2026-12-31"
+    },
+    "gemini-3.1-flash-lite": {
+      "provider": "google", "input_per_1m": 0.25, "cached_input_per_1m": 0.025, "output_per_1m": 1.50,
+      "checked_on": "2026-12-14", "source_url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "gemini-2.5-flash-lite": {
+      "provider": "google", "input_per_1m": 0.10, "cached_input_per_1m": 0.01, "output_per_1m": 0.40,
+      "checked_on": "2026-12-14", "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "note": "Access requires prior Gemini 2.5 usage"
+    }
+  }
+}
